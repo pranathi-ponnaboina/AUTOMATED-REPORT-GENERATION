@@ -1,0 +1,88 @@
+{
+  "title": "Q2 2026 Business Performance Report",
+  "subtitle": "Operational Insights & Strategic Outlook",
+  "author": "Strategy & Analytics Team",
+  "department": "Finance & Operations",
+  "date": "2026-05-26",
+  "footer": "Confidential — Internal Use Only",
+
+  "summary": "Q2 2026 demonstrated strong revenue momentum with a 14% year-over-year increase driven by product expansion and improved customer retention. Operational costs were held within budget across all major divisions. Key risks remain in supply chain volatility and competitive pricing pressure in the APAC region. This report outlines performance across all business units and sets strategic priorities for Q3.",
+
+  "sections": [
+    {
+      "heading": "Financial Performance",
+      "body": "Revenue for Q2 2026 totalled $42.7M, representing a 14% increase year-over-year and a 6% improvement over Q1 2026. Gross margin improved to 61.3% as a result of renegotiated vendor contracts and higher-margin product mix.\n\nOperating expenses were $18.1M, coming in 3.2% below the quarterly budget. EBITDA for the period was $8.4M, the highest recorded in six quarters.",
+      "table": {
+        "headers": ["Metric", "Q2 2025", "Q1 2026", "Q2 2026", "YoY Change"],
+        "rows": [
+          ["Revenue ($M)",       "37.5",  "40.3",  "42.7",  "+14.0%"],
+          ["Gross Margin (%)",   "58.1",  "59.8",  "61.3",  "+3.2pp"],
+          ["Operating Exp ($M)", "19.2",  "18.6",  "18.1",  "-5.7%"],
+          ["EBITDA ($M)",        "5.9",   "7.1",   "8.4",   "+42.4%"],
+          ["Net Profit ($M)",    "3.4",   "4.6",   "5.8",   "+70.6%"]
+        ]
+      }
+    },
+    {
+      "heading": "Sales & Customer Growth",
+      "body": "The sales team closed 312 new enterprise accounts in Q2, exceeding the target of 280 by 11.4%. Customer churn decreased to 2.1%, down from 3.4% in Q2 2025, reflecting the success of the new onboarding programme launched in January.\n\nAverage contract value increased to $136K, supported by bundled product offerings and expanded professional services packages.",
+      "bullets": [
+        "312 new enterprise accounts closed (+11.4% vs target)",
+        "Customer churn reduced to 2.1% (down from 3.4% YoY)",
+        "Average contract value: $136K (+18% YoY)",
+        "Net Promoter Score improved to 72 (up from 61 in Q2 2025)",
+        "Top-performing regions: North America (41%), Europe (29%), APAC (22%)"
+      ]
+    },
+    {
+      "heading": "Product & Technology",
+      "body": "The platform reached 99.97% uptime across all production environments, surpassing the 99.9% SLA commitment. Three major product releases were shipped in Q2, incorporating 47 customer-requested features.\n\nThe engineering team completed the multi-region infrastructure migration ahead of schedule, reducing average API response time by 34% and cutting cloud infrastructure costs by $210K annually.",
+      "table": {
+        "headers": ["Initiative", "Status", "Impact", "Owner"],
+        "rows": [
+          ["Multi-region migration",       "Completed", "−34% latency, −$210K/yr cost", "Platform Eng"],
+          ["Self-serve onboarding portal", "Completed", "−40% support tickets at signup", "Product"],
+          ["AI-assisted reporting module", "In Progress", "ETA: Q3 2026",                "AI Team"],
+          ["SOC 2 Type II renewal",        "In Review",   "Audit closes July 15",        "Security"]
+        ]
+      }
+    },
+    {
+      "heading": "People & Operations",
+      "body": "Headcount grew to 487 full-time employees as of May 2026, an increase of 31 since the start of the year. Voluntary attrition remained low at 8.2% annualised, well below the industry benchmark of 13.5%.\n\nEmployee engagement scores reached an all-time high of 82%, driven by flexible work policy updates and the launch of the Learning & Development stipend programme.",
+      "bullets": [
+        "Total headcount: 487 FTE (net +31 YTD)",
+        "Voluntary attrition: 8.2% annualised (industry avg: 13.5%)",
+        "Employee engagement score: 82% (all-time high)",
+        "32 internal promotions granted in Q2",
+        "New L&D stipend programme: 76% participation rate"
+      ]
+    },
+    {
+      "heading": "Risks & Mitigation",
+      "body": "The following risks have been identified and are being actively managed. Risk owners are accountable for quarterly updates to the Risk Register.",
+      "table": {
+        "headers": ["Risk", "Likelihood", "Impact", "Mitigation"],
+        "rows": [
+          ["Supply chain disruption",      "Medium", "High",   "Dual-sourcing programme initiated Q1"],
+          ["APAC competitive pricing",     "High",   "Medium", "Value-based pricing review underway"],
+          ["Regulatory changes (EU AI Act)","Medium","High",   "Legal review & compliance roadmap active"],
+          ["Key-person dependency",        "Low",    "High",   "Succession plans documented for all VPs"],
+          ["Currency headwinds (USD/EUR)", "Medium", "Medium", "Hedging strategy in place through Q4"]
+        ]
+      }
+    },
+    {
+      "heading": "Q3 2026 Priorities",
+      "body": "Building on Q2 momentum, the following strategic priorities have been approved for Q3 2026 execution.",
+      "bullets": [
+        "Launch AI-assisted reporting module to all enterprise customers (August target)",
+        "Expand APAC sales team by 8 headcount to counter competitive pressure",
+        "Complete SOC 2 Type II audit and publish trust report",
+        "Achieve 320 new enterprise account closures (Q3 target)",
+        "Roll out Manager Excellence programme to all people-managers (September)",
+        "Finalise EU AI Act compliance roadmap and publish internal policy"
+      ]
+    }
+  ]
+}

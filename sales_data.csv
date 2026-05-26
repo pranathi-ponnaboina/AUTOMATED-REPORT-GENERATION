@@ -1,0 +1,59 @@
+date,region,product,category,units_sold,unit_price,cost_per_unit,sales_rep,customer_segment
+2026-01-03,North America,ProSuite X1,Software,142,299.99,89.00,Alice Morgan,Enterprise
+2026-01-05,Europe,DataSync Pro,Software,98,199.99,62.00,Bruno Klein,Mid-Market
+2026-01-07,APAC,CloudBase Lite,Cloud,210,49.99,12.50,Chen Wei,SMB
+2026-01-10,North America,ProSuite X1,Software,178,299.99,89.00,Diana Park,Enterprise
+2026-01-12,Latin America,DataSync Pro,Software,55,199.99,62.00,Eduardo Silva,Mid-Market
+2026-01-15,Europe,CloudBase Pro,Cloud,134,129.99,35.00,Franz Meyer,Mid-Market
+2026-01-18,APAC,ProSuite X1,Software,89,299.99,89.00,Chen Wei,Enterprise
+2026-01-20,North America,CloudBase Lite,Cloud,320,49.99,12.50,Alice Morgan,SMB
+2026-01-22,Europe,SecureVault,Security,76,399.99,110.00,Bruno Klein,Enterprise
+2026-01-25,North America,SecureVault,Security,112,399.99,110.00,Diana Park,Enterprise
+2026-01-28,APAC,DataSync Pro,Software,145,199.99,62.00,Grace Liu,Mid-Market
+2026-01-30,Latin America,CloudBase Lite,Cloud,88,49.99,12.50,Eduardo Silva,SMB
+2026-02-03,North America,ProSuite X1,Software,198,299.99,89.00,Alice Morgan,Enterprise
+2026-02-05,Europe,ProSuite X1,Software,115,299.99,89.00,Franz Meyer,Enterprise
+2026-02-08,APAC,CloudBase Pro,Cloud,175,129.99,35.00,Grace Liu,Mid-Market
+2026-02-10,North America,DataSync Pro,Software,134,199.99,62.00,Diana Park,Mid-Market
+2026-02-12,Latin America,SecureVault,Security,42,399.99,110.00,Eduardo Silva,Enterprise
+2026-02-15,Europe,CloudBase Lite,Cloud,255,49.99,12.50,Bruno Klein,SMB
+2026-02-18,North America,CloudBase Pro,Cloud,188,129.99,35.00,Alice Morgan,Mid-Market
+2026-02-20,APAC,SecureVault,Security,67,399.99,110.00,Chen Wei,Enterprise
+2026-02-22,Europe,DataSync Pro,Software,108,199.99,62.00,Franz Meyer,Mid-Market
+2026-02-25,North America,ProSuite X1,Software,215,299.99,89.00,Diana Park,Enterprise
+2026-02-28,Latin America,CloudBase Pro,Cloud,72,129.99,35.00,Eduardo Silva,Mid-Market
+2026-03-03,APAC,DataSync Pro,Software,162,199.99,62.00,Grace Liu,Mid-Market
+2026-03-05,North America,SecureVault,Security,145,399.99,110.00,Alice Morgan,Enterprise
+2026-03-08,Europe,ProSuite X1,Software,132,299.99,89.00,Bruno Klein,Enterprise
+2026-03-10,APAC,CloudBase Lite,Cloud,278,49.99,12.50,Chen Wei,SMB
+2026-03-12,North America,DataSync Pro,Software,167,199.99,62.00,Diana Park,Mid-Market
+2026-03-15,Latin America,ProSuite X1,Software,68,299.99,89.00,Eduardo Silva,Enterprise
+2026-03-18,Europe,CloudBase Pro,Cloud,198,129.99,35.00,Franz Meyer,Mid-Market
+2026-03-20,North America,CloudBase Lite,Cloud,412,49.99,12.50,Alice Morgan,SMB
+2026-03-22,APAC,SecureVault,Security,88,399.99,110.00,Grace Liu,Enterprise
+2026-03-25,Europe,DataSync Pro,Software,125,199.99,62.00,Bruno Klein,Mid-Market
+2026-03-28,North America,ProSuite X1,Software,234,299.99,89.00,Diana Park,Enterprise
+2026-03-30,Latin America,CloudBase Lite,Cloud,95,49.99,12.50,Eduardo Silva,SMB
+2026-04-02,North America,CloudBase Pro,Cloud,225,129.99,35.00,Alice Morgan,Mid-Market
+2026-04-05,APAC,ProSuite X1,Software,118,299.99,89.00,Chen Wei,Enterprise
+2026-04-08,Europe,SecureVault,Security,94,399.99,110.00,Franz Meyer,Enterprise
+2026-04-10,North America,DataSync Pro,Software,178,199.99,62.00,Diana Park,Mid-Market
+2026-04-12,Latin America,CloudBase Pro,Cloud,65,129.99,35.00,Eduardo Silva,Mid-Market
+2026-04-15,APAC,CloudBase Lite,Cloud,315,49.99,12.50,Grace Liu,SMB
+2026-04-18,Europe,ProSuite X1,Software,148,299.99,89.00,Bruno Klein,Enterprise
+2026-04-20,North America,SecureVault,Security,168,399.99,110.00,Alice Morgan,Enterprise
+2026-04-22,APAC,DataSync Pro,Software,188,199.99,62.00,Chen Wei,Mid-Market
+2026-04-25,Europe,CloudBase Lite,Cloud,289,49.99,12.50,Franz Meyer,SMB
+2026-04-28,North America,ProSuite X1,Software,256,299.99,89.00,Diana Park,Enterprise
+2026-04-30,Latin America,DataSync Pro,Software,78,199.99,62.00,Eduardo Silva,Mid-Market
+2026-05-02,APAC,CloudBase Pro,Cloud,205,129.99,35.00,Grace Liu,Mid-Market
+2026-05-05,North America,CloudBase Lite,Cloud,445,49.99,12.50,Alice Morgan,SMB
+2026-05-08,Europe,DataSync Pro,Software,138,199.99,62.00,Bruno Klein,Mid-Market
+2026-05-10,North America,ProSuite X1,Software,278,299.99,89.00,Diana Park,Enterprise
+2026-05-12,APAC,SecureVault,Security,102,399.99,110.00,Chen Wei,Enterprise
+2026-05-15,Latin America,CloudBase Pro,Cloud,88,129.99,35.00,Eduardo Silva,Mid-Market
+2026-05-18,Europe,ProSuite X1,Software,165,299.99,89.00,Franz Meyer,Enterprise
+2026-05-20,North America,DataSync Pro,Software,195,199.99,62.00,Alice Morgan,Mid-Market
+2026-05-22,APAC,CloudBase Lite,Cloud,342,49.99,12.50,Grace Liu,SMB
+2026-05-25,Europe,SecureVault,Security,108,399.99,110.00,Bruno Klein,Enterprise
+2026-05-26,North America,CloudBase Pro,Cloud,267,129.99,35.00,Diana Park,Mid-Market
